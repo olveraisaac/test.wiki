@@ -10,7 +10,7 @@ Here is my text, everybody
 ### Heading 3
 #### Heading 4
 
-![image](imagen de perfil.png) 
+![image](![image](https://github.com/user-attachments/assets/f6ce3c24-9d9a-41ec-b0ea-7434f292383e)) 
 
 [olvera.isaac77@gmail.com](mailto:olvera.isaac77@gmail.com)
 
